@@ -21,6 +21,7 @@ public class GuessMyNumber
         
         while(!guessed) {
         int guess = in.nextInt();
+        
         if (number == guess) {
             guessed = true;
             System.out.printf("Congratulations, you guessed it! This round’s number is %d.\n",guess);
